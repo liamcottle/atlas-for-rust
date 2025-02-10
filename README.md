@@ -21,18 +21,18 @@ Atlas is an **unofficial** interactive map experience for [Rust](https://rust.fa
 ## Features
 
 - Shows a realtime updating interactive map, including:
-    - Hackable Crates
-    - Cargo Ship
-    - Chinook
+    - Hackable Crates (buged size and location but exist)
+    - Cargo Ship (buged size and location but exist)
+    - Chinook (buged size and location but exist)
     - Explosions
-    - Vending Machines
+    - Vending Machines (General location no status show and current prices)
     - Team Members
 - Shows realtime server stats
     - Current player count
     - How long since last wipe
 - Send and Receive realtime Team Chat messages
-- Search items for sale in Vending Machines across the map
-- Supports "Pairing" with Rust Servers from the in game menu
+- Search items for sale in Vending Machines across the map (with old price system on Compound and Bandit)
+- Supports "Pairing" with Rust Servers from the in game menu (Old version of Pairing not update included)
 - Supports adding Rust servers manually without using the in game pairing menu
     - Useful if you run your own server and have access to server files
 
