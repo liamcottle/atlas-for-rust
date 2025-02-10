@@ -48,7 +48,7 @@ Atlas is an **unofficial** interactive map experience for [Rust](https://rust.fa
 
 ## How to Install
 
-- Download the latest installer from [Releases](https://github.com/liamcottle/atlas-for-rust/releases)
+- Download the latest installer from [Releases](https://github.com/c74k/atlas-dla-rusta/releases)
 - After downloading, run `AtlasForRust-x.y.z-win.exe`
 - Connect with Rust+ from the Atlas welcome screen
 - Pair with your Rust server from the in game menu
